@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.gain { color: #16a34a; }
+.loss { color: #dc2626; }
+
+
